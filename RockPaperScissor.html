@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="./RockPaperScissor.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Rock Paper Scissors</h1>
+    <div class="subtitle">Play rock-paper-scissors with AI</div>
+
+    <div class="score-title">Score</div>
+
+    <div class="score-board">
+      <div class="player">
+        <div class="score human-score" id="humanScore">0</div>
+        <div class="label">👦 Human</div>
+        <div class="emoji" id="Hemoji">✊</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="player">
+        <div class="score ai-score" id="aiScore">0</div>
+        <div class="label">🤖 AI</div>
+        <div class="emoji" id="Aemoji">✊</div>
+      </div>
+    </div>
+
+    <div class="start" id="display">Start Game</div>
+
+    <div class="result" id="resultText">Make your move!</div>
+
+    <div class="buttons">
+      <button class="choice-btn" onclick="play('Rock')">✊ Rock</button>
+      <button class="choice-btn" onclick="play('Paper')">✋ Paper</button>
+      <button class="choice-btn" onclick="play('Scissors')">✌ Scissors</button>
+    </div>
+
+    <button class="reset-btn" onclick="resetGame()">Reset</button>
+
+    <div class="total">
+      🎮 Total Games: <span id="totalGames">0</span>
+    </div>
+  </div>
+    <script src="./RockPaperScissor.js"></script>
+</body>
+</html>
